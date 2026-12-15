@@ -1,11 +1,8 @@
-import { useState } from 'react'
-
-import heroImg from './assets/hero.png'
-import './App.css'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import Home from './Pages/Home'
+
 function App() {
- return (
+  return (
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />

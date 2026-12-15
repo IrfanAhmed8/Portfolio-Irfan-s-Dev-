@@ -1,41 +1,20 @@
-import React from 'react'
-import portfolioImg from '../assets/profile.png'
-import '../styles/heroSection.css';
+import { FiArrowDownRight, FiGithub, FiLinkedin } from 'react-icons/fi'
+
 function HeroSection() {
   return (
-    <div id='home' data-aos="fade-up" className="hero-section" style={{display:'flex',alignItems: "center",marginTop:"150px"}}>
-        <div className="hero-text" style={{flex:1, paddingLeft:'40px'}}>
-            <h1 style={{ fontSize: "4rem", marginBottom: "10px", fontWeight: 'bolder'}}>
-    Hi, I'm Irfan Ahmed
-  </h1>
-            <p style={{fontSize:"1.4rem", fontWeight:'bold'}}>Software engineer driven by curiosity and a passion for solving complex engineering problems. I enjoy building scalable systems, optimizing performance, and designing solutions that remain reliable as they grow. Interested in system design, distributed systems, and the challenges of latency, scalability, and efficiency.
-</p>
+    <section id="home" className="hero section">
+      <div className="hero-main">
+        <div className="hero-content">
+          <div className="availability"><span className="status-dot" /> Final-year Computer Science student</div>
+          <p className="hero-intro">Curious by nature. Engineer by practice.</p>
+          <h1>Building thoughtful<br className="hero-break" />{' '}software for an <span>intelligent</span> world<span className="hero-period">.</span></h1>
+          
+          
         </div>
-       <div
-  className="hero-image"
-  style={{
-    width: "17%",
-    height: "350px",
-    overflow: "hidden",
-    paddingRight: "10px",
-  }}
->
-  <img
-    src={portfolioImg}
-    alt="Hero"
-    style={{
-      width: "100%",
-      height: "100%",
-      objectFit: "contain",
-      border: "4px solid rgba(255,255,255,0.3)",
-      borderRadius: "16px",
-      boxShadow: "0 0 19px rgba(255,255,255,0.15)",
-      
-
-    }}
-  />
-</div>
-    </div>
+        <div className="hero-art" role="img" aria-label="Decorative illustration representing AI, machine learning and systems"><div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" /><div className="art-orbit orbit-three" /><div className="art-core"><span>IA</span><small>IDEAS → SYSTEMS</small></div><span className="art-node node-one">AI</span><span className="art-node node-two">SYSTEMS</span><span className="art-node node-three">ML</span><span className="art-caption">A mind for the<br />big picture.</span><span className="art-index">01 / 05</span></div>
+      </div>
+      <a className="scroll-cue" href="#about"><span /> Scroll to explore</a>
+    </section>
   )
 }
 

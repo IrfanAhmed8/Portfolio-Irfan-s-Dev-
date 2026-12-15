@@ -1,2 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 @import "tailwindcss";
 @plugin "daisyui";
+
+:root{font-family:'DM Sans',sans-serif;color:#263849;background:#f7f9fc;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-optical-sizing:auto;font-weight:400;--ink:#263849;--muted:#64748b;--blue:#8eadc5;--line:#e4eaf0;--paper:#fff;--soft:#f1f4f7;--serif:'Manrope',sans-serif}
+*{box-sizing:border-box}html{min-width:320px;scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;min-width:320px;min-height:100vh;background:#f7f9fc}body,button,a{font-family:'DM Sans',sans-serif}button{color:inherit}a{color:inherit}::selection{background:#dceaf4;color:#263849}:focus-visible{outline:3px solid #8eadc5;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
