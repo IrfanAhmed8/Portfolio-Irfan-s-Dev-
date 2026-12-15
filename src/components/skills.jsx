@@ -1,64 +1,17 @@
-import {
-  FaJava,
-  FaPython,
-  FaReact,
-  FaHtml5,
-  FaCss3Alt,
-  FaNodeJs,
-  FaDocker,
-  FaAws,
-  FaGitAlt,
-} from "react-icons/fa";
+import { FaAws, FaCss3Alt, FaDocker, FaGitAlt, FaHtml5, FaJava, FaNodeJs, FaPython, FaReact } from 'react-icons/fa'
+import { SiCplusplus, SiExpress, SiJavascript, SiMongodb, SiMysql, SiPostman, SiSpringboot, SiTailwindcss } from 'react-icons/si'
 
-import {
-  SiCplusplus,
-  SiJavascript,
-  SiSpringboot,
-  SiExpress,
-  SiTailwindcss,
-  SiMysql,
-  SiMongodb,
-  SiPostman,
-} from "react-icons/si";
-import '../styles/skills.css'
+const groups = [
+  { title: 'Programming languages', note: 'The building blocks', items: [['Java', FaJava], ['Python', FaPython], ['C++', SiCplusplus], ['JavaScript', SiJavascript]] },
+  { title: 'Frontend development', note: 'Interfaces & experiences', items: [['React.js', FaReact], ['HTML', FaHtml5], ['CSS', FaCss3Alt], ['Tailwind CSS', SiTailwindcss]] },
+  { title: 'Backend development', note: 'Services & application logic', items: [['Spring Boot', SiSpringboot], ['Node.js', FaNodeJs], ['Express.js', SiExpress]] },
+  { title: 'AI & machine learning', note: 'Areas of interest', items: [['AI', null], ['Machine learning', null], ['YOLOv8', null], ['RAG', null]] },
+  { title: 'Databases', note: 'Data & persistence', items: [['MySQL', SiMysql], ['MongoDB', SiMongodb]] },
+  { title: 'Tools & technologies', note: 'Build, test & ship', items: [['Git', FaGitAlt], ['Docker', FaDocker], ['AWS', FaAws], ['Postman', SiPostman]] },
+]
+
 function Skills() {
-  const skills = [
-  { name: "Java", icon: <FaJava color="#f89820" /> },
-  { name: "Python", icon: <FaPython color="#3776AB" /> },
-  { name: "C++", icon: <SiCplusplus color="#00599C" /> },
-  { name: "JavaScript", icon: <SiJavascript color="#F7DF1E" /> },
-  { name: "Spring Boot", icon: <SiSpringboot color="#6DB33F" /> },
-
-  { name: "Node.js", icon: <FaNodeJs color="#339933" /> },
-  { name: "Express.js", icon: <SiExpress color="#FFFFFF" /> },
-  { name: "React.js", icon: <FaReact color="#61DAFB" /> },
-  { name: "HTML", icon: <FaHtml5 color="#E34F26" /> },
-  { name: "CSS", icon: <FaCss3Alt color="#1572B6" /> },
-
-  { name: "Tailwind CSS", icon: <SiTailwindcss color="#06B6D4" /> },
-  { name: "MySQL", icon: <SiMysql color="#4479A1" /> },
-  { name: "MongoDB", icon: <SiMongodb color="#47A248" /> },
-  { name: "Git", icon: <FaGitAlt color="#F05032" /> },
-  { name: "Docker", icon: <FaDocker color="#2496ED" /> },
-
-  { name: "Postman", icon: <SiPostman color="#FF6C37" /> },
-  { name: "AWS", icon: <FaAws color="#FF9900" /> },
-];
-
-  return (
-    <div id='skills' className="skills"  data-aos="zoom-in">
-        <h1 className="skills-title">Skills</h1>
-<div className="skill-container" data-aos="zoom-in">
-      {skills.map((skill) => (
-        <div className="skill-box" key={skill.name}>
-          {skill.icon}
-          
-        </div>
-      ))}
-    </div>
-    </div>
-    
-  );
+  return <section id="skills" className="section skills-section"><div className="section-heading"><p className="eyebrow">My toolkit</p><h2>Tools for turning ideas into systems.</h2><p>A growing set of technologies I use and explore across software and AI.</p></div><div className="skill-groups">{groups.map((group, index) => <article className="skill-group" key={group.title}><div className="skill-group-heading"><span>0{index + 1}</span><div><h3>{group.title}</h3><p>{group.note}</p></div></div><div className="skill-items">{group.items.map(([name, Icon]) => <span className="skill-item" key={name}>{Icon ? <Icon aria-hidden="true" /> : <span className="skill-placeholder-icon" aria-hidden="true">✳</span>}{name}</span>)}</div></article>)}</div></section>
 }
 
-export default Skills;
+export default Skills
